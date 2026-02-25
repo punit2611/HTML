@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Locator | Commercial Vehicle Service</title>
+    <style>
+        * {
+            background-color: linear-gradient(135deg, #ffffff, #79839c, #455558);
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: linear-gradient(135deg, #ffffff, #79839c, #455558);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Main Container */
+        .locator-card {
+            background: #fff;
+            width: 900px;
+            max-width: 95%;
+            display: flex;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Left Side: Map Image */
+        .map-section {
+            flex: 1;
+            background-color: #e9ecef;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .map-placeholder {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            /* Placeholder for the India map image */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        /* Right Side: Form */
+        .form-section {
+            flex: 1;
+            padding: 50px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .header-title {
+            display: flex;
+            align-items: center;
+            color: #85a4c3; /* Industrial Red */
+            font-size: 1.5rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+        }
+
+        .header-title span {
+            margin-right: 10px;
+            font-size: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-size: 0.8rem;
+            color: #777;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 1rem;
+            color: #333;
+            background-color: #fff;
+            appearance: none; /* Custom arrow look */
+            background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22%23b32a2a%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%226%209%2012%2015%2018%209%22%3E%3C/polyline%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 15px top 50%;
+            background-size: 18px;
+        }
+
+        select:focus {
+            outline: none;
+            border-color: #85a4c3;
+        }
+
+        .search-btn {
+            background-color: #85a4c3;
+            color: white;
+            border: none;
+            padding: 15px;
+            width: 100%;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: background 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .search-btn:hover {
+            background-color: #85a4c3;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .locator-card {
+                flex-direction: column;
+                width: 95%;
+            }
+            .form-section {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body style="background-color: linear-gradient(135deg, #ffffff, #79839c, #455558);">
+
+    <div class="locator-card">
+        <div class="map-section">
+            <img src="./indmap.jpeg" alt="India Map Network" class="map-placeholder">
+        </div>
+
+        <div class="form-section">
+            <div class="header-title">
+                <span></span> WORKSHOP LOCATOR
+            </div>
+
+            <p style="font-size: 0.9rem; color: #666; margin-bottom: 20px;">LOOKING FOR</p>
+
+            <div class="form-group">
+                <label>Select State</label>
+                <select>
+                    <option value="" disabled selected>SELECT STATE / UT</option>
+                    <option value="andhra-pradesh">Andhra Pradesh</option>
+    <option value="arunachal-pradesh">Arunachal Pradesh</option>
+    <option value="assam">Assam</option>
+    <option value="bihar">Bihar</option>
+    <option value="chhattisgarh">Chhattisgarh</option>
+    <option value="goa">Goa</option>
+    <option value="gujarat">Gujarat</option>
+    <option value="haryana">Haryana</option>
+    <option value="himachal-pradesh">Himachal Pradesh</option>
+    <option value="jharkhand">Jharkhand</option>
+    <option value="karnataka">Karnataka</option>
+    <option value="kerala">Kerala</option>
+    <option value="madhya-pradesh">Madhya Pradesh</option>
+    <option value="maharashtra">Maharashtra</option>
+    <option value="manipur">Manipur</option>
+    <option value="meghalaya">Meghalaya</option>
+    <option value="mizoram">Mizoram</option>
+    <option value="nagaland">Nagaland</option>
+    <option value="odisha">Odisha</option>
+    <option value="punjab">Punjab</option>
+    <option value="rajasthan">Rajasthan</option>
+    <option value="sikkim">Sikkim</option>
+    <option value="tamil-nadu">Tamil Nadu</option>
+    <option value="telangana">Telangana</option>
+    <option value="tripura">Tripura</option>
+    <option value="uttar-pradesh">Uttar Pradesh</option>
+    <option value="uttarakhand">Uttarakhand</option>
+    <option value="west-bengal">West Bengal</option>
+
+    <option value="andaman-nicobar">Andaman and Nicobar Islands</option>
+    <option value="chandigarh">Chandigarh</option>
+    <option value="dadra-nagar-haveli-daman-diu">Dadra and Nagar Haveli and Daman and Diu</option>
+    <option value="delhi">Delhi (NCT)</option>
+    <option value="jammu-kashmir">Jammu and Kashmir</option>
+    <option value="ladakh">Ladakh</option>
+    <option value="lakshadweep">Lakshadweep</option>
+    <option value="puducherry">Puducherry</option>
+                </select>
+            </div>
+
+           <div class="form-group">
+    <label>Select City</label>
+    <select id="citySelect">
+        <option value="" disabled selected>SELECT CITY</option>
+    </select>
+</div>
+            <script>
+const cityData = {
+    
+    "andhra-pradesh": ["Visakhapatnam", "Vijayawada", "Guntur", "Nellore", "Tirupati"],
+    "arunachal-pradesh": ["Itanagar", "Tawang", "Ziro", "Pasighat", "Naharlagun"],
+    "assam": ["Guwahati", "Dibrugarh", "Silchar", "Jorhat", "Tezpur"],
+    "bihar": ["Patna", "Gaya", "Bhagalpur", "Muzaffarpur", "Darbhanga"],
+    "chhattisgarh": ["Raipur", "Bhilai", "Bilaspur", "Korba", "Jagdalpur"],
+    "goa": ["Panaji", "Margao", "Vasco da Gama", "Mapusa", "Ponda"],
+    "gujarat": ["Ahmedabad", "Surat", "Vadodara", "Rajkot", "Bhavnagar"],
+    "haryana": ["Faridabad", "Gurugram", "Panipat", "Ambala", "Rohtak"],
+    "himachal-pradesh": ["Shimla", "Dharamshala", "Solan", "Mandi", "Kullu"],
+    "jharkhand": ["Ranchi", "Jamshedpur", "Dhanbad", "Bokaro", "Deoghar"],
+    "karnataka": ["Bengaluru", "Mysuru", "Hubballi", "Mangaluru", "Belagavi"],
+    "kerala": ["Thiruvananthapuram", "Kochi", "Kozhikode", "Thrissur", "Kollam"],
+    "madhya-pradesh": ["Indore", "Bhopal", "Jabalpur", "Gwalior", "Ujjain"],
+    "maharashtra": ["Mumbai", "Pune", "Nagpur", "Thane", "Nashik"],
+    "manipur": ["Imphal", "Thoubal", "Bishnupur", "Churachandpur", "Senapati"],
+    "meghalaya": ["Shillong", "Tura", "Jowai", "Nongpoh", "Williamnagar"],
+    "mizoram": ["Aizawl", "Lunglei", "Saiha", "Champhai", "Kolasib"],
+    "nagaland": ["Kohima", "Dimapur", "Mokokchung", "Tuensang", "Wokha"],
+    "odisha": ["Bhubaneswar", "Cuttack", "Rourkela", "Berhampur", "Sambalpur"],
+    "punjab": ["Ludhiana", "Amritsar", "Jalandhar", "Patiala", "Mohali"],
+    "rajasthan": ["Jaipur", "Jodhpur", "Kota", "Bikaner", "Ajmer"],
+    "sikkim": ["Gangtok", "Namchi", "Gyalshing", "Mangan", "Singtam"],
+    "tamil-nadu": ["Chennai", "Coimbatore", "Madurai", "Salem", "Tiruchirappalli"],
+    "telangana": ["Hyderabad", "Warangal", "Nizamabad", "Khammam", "Karimnagar"],
+    "tripura": ["Agartala", "Udaipur", "Dharmanagar", "Ambassa", "Kailasahar"],
+    "uttar-pradesh": ["Lucknow", "Kanpur", "Varanasi", "Agra", "Meerut"],
+    "uttarakhand": ["Dehradun", "Haridwar", "Roorkee", "Haldwani", "Rudrapur"],
+    "west-bengal": ["Kolkata", "Howrah", "Asansol", "Siliguri", "Durgapur"],
+    "andaman-nicobar": ["Port Blair", "Diglipur", "Mayabunder", "Havelock Island", "Rangat"],
+    "chandigarh": ["Chandigarh City", "Sector 17", "Mani Majra", "Burail", "Kajheri"],
+    "dadra-nagar-haveli": ["Daman", "Silvassa", "Diu", "Dadra", "Amli"],
+    "delhi": ["New Delhi", "North Delhi", "South Delhi", "East Delhi", "West Delhi"],
+    "jammu-kashmir": ["Srinagar", "Jammu", "Anantnag", "Baramulla", "Kathua"],
+    "ladakh": ["Leh", "Kargil", "Diskit", "Padum", "Nubra"],
+    "lakshadweep": ["Kavaratti", "Agatti", "Minicoy", "Amini", "Andrott"],
+    "puducherry": ["Puducherry City", "Karaikal", "Mahe", "Yanam", "Oulgaret"]
+};
+
+function populateCities() {
+    const stateSelect = document.getElementById("stateSelect");
+    const citySelect = document.getElementById("citySelect");
+    const selectedState = stateSelect.value;
+
+    citySelect.innerHTML = '<option value="" disabled selected>SELECT CITY</option>';
+
+    if (selectedState && cityData[selectedState]) {
+        cityData[selectedState].forEach(city => {
+            let option = document.createElement("option");
+            option.value = city.toLowerCase().replace(/\s+/g, '-');
+            option.textContent = city;
+            citySelect.appendChild(option);
+        });
+    }
+}
+</script>
+
+            <button class="search-btn">SEARCH</button>
+        </div>
+    </div>
+
+</body>
+</html>
